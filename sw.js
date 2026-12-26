@@ -6,7 +6,7 @@
  * The cache name changes with every published version (set by tools/publish.js), and older caches are removed.
  */
 'use strict';
-var CACHE = 'jamiya-7712ad60eb';
+var CACHE = 'jamiya-513f3d6c5a';
 
 self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
